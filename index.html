@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¡Nos casamos! · Flor y Ger</title>
+<meta name="description" content="Flor y Ger se casan. Te esperamos en Salón Muriel, CABA.">
+<meta property="og:title" content="¡Nos casamos! · Flor y Ger">
+<meta property="og:description" content="Te esperamos para celebrar juntos.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="theme-color" content="#fff6ef">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ PORTADA (página 1) ============ -->
+<div id="intro" class="intro" role="button" tabindex="0" aria-label="Abrir la invitación">
+  <div class="intro-sello">
+    <img src="assets/sello.png" alt="">
+    <span class="intro-texto">tocá para abrir</span>
+  </div>
+</div>
+
+<main class="card" id="card">
+
+  <!-- ============ PÁGINA 2 · Portada / fecha ============ -->
+  <section class="page" id="inicio" aria-label="Nos casamos">
+    <img class="abs twinkle" src="assets/destello-1.png" alt="" style="--x:513.3;--y:79;--w:18.1">
+    <img class="abs twinkle d2" src="assets/destello-2.png" alt="" style="--x:675.3;--y:79.8;--w:15.1">
+    <img class="abs reveal float" src="assets/anillos.png" alt="" style="--x:499.1;--y:107.5;--w:183.6">
+    <h1 class="abs t-titulo reveal" style="--y:190">¡NOS CASAMOS!</h1>
+    <img class="abs reveal pop" src="assets/hero.jpg" alt="Flor y Ger" style="--x:83.8;--y:324.8;--w:1020.9">
+    <img class="abs write" src="assets/nombres.png" alt="Flor y Ger" style="--x:281.3;--y:1715.9;--w:620.4">
+    <div class="abs reveal" style="--x:0;--y:1980;--w:1188">
+      <img src="assets/calendario.jpg" alt="Sábado 19" class="full">
+    </div>
+    <img class="abs draw" src="assets/circulo-19.png" alt="" style="--x:463.3;--y:2111.1;--w:250.1">
+    <img class="abs reveal sway s-rosa" src="assets/rosa.png" alt="" style="--x:43.4;--y:2443.9;--w:286.4;z-index:3">
+  </section>
+
+  <!-- ============ PÁGINA 3 · Cuenta regresiva / lugar / historia ============ -->
+  <section class="page" id="cuando" aria-label="Cuenta regresiva y lugar">
+    <h2 class="abs t-damos reveal" style="--y:136">damos el sí, en...</h2>
+
+    <div class="abs caja-rosa reveal" style="--x:95;--y:295;--w:1005;--h:512">
+      <div class="cuenta" id="cuenta" aria-live="polite">
+        <div class="cu"><span class="num" data-k="d">000</span><span class="lab">días</span></div>
+        <div class="cu"><span class="num" data-k="h">00</span><span class="lab">horas</span></div>
+        <div class="cu"><span class="num" data-k="m">00</span><span class="lab">min</span></div>
+        <div class="cu"><span class="num" data-k="s">00</span><span class="lab">seg</span></div>
+      </div>
+      <p class="cuenta-fin" id="cuentaFin" hidden>¡Hoy es el día!</p>
+    </div>
+    <button class="abs btn reveal" id="btnAgendar" style="--x:448;--y:686;--w:299;--h:66">AGENDAR</button>
+    <img class="abs reveal sway s-mono" src="assets/mono.png" alt="" style="--x:902.1;--y:702.1;--w:240.3;z-index:2">
+
+    <img class="abs reveal pop" src="assets/marco-salon.png" alt="" style="--x:188.6;--y:965.1;--w:810.8">
+    <img class="abs write" src="assets/salon-muriel.png" alt="Salón Muriel" style="--x:287.1;--y:1263.6;--w:613.6">
+    <div class="abs lugar reveal" style="--x:290;--y:1444;--w:608">
+      <span>21:00 hs</span><i aria-hidden="true"></i><span>CABA</span>
+    </div>
+    <a class="abs btn reveal" id="btnMapa" target="_blank" rel="noopener" style="--x:430;--y:1598;--w:328;--h:71">VER MAPA</a>
+
+    <img class="abs reveal float d2" src="assets/camara.png" alt="" style="--x:958;--y:1932.6;--w:148.1">
+    <h2 class="abs t-historia reveal" style="--x:183;--y:1977">Nuestra historia</h2>
+    <img class="abs write" src="assets/momentos.png" alt="momentos" style="--x:577.8;--y:1991.8;--w:432.2">
+
+    <div class="abs carrusel" id="carrusel" style="--x:0;--y:2218;--w:1188;--h:280" aria-label="Fotos de nuestra historia">
+      <div class="pista" id="pista"></div>
+    </div>
+  </section>
+
+  <!-- ============ PÁGINA 4 · Dress code / playlist / firmas / regalos ============ -->
+  <section class="page" id="fiesta" aria-label="Dress code, playlist, libro de firmas y regalos">
+    <div class="abs banda reveal" style="--x:0;--y:172;--w:1188;--h:143">
+      <span>Dress code</span><em>elegante</em>
+    </div>
+
+    <div class="abs fondo-rosa" style="--x:0;--y:548;--w:1188;--h:599"></div>
+    <img class="abs reveal float s-torta" src="assets/torta.png" alt="" style="--x:848;--y:358.8;--w:296.2;z-index:2">
+    <h2 class="abs t-playlist reveal" style="--y:599">Playlist</h2>
+    <p class="abs t-pregunta reveal" style="--y:732">¿Qué canción no puede faltar en la fiesta<br>para que salgas a bailar?</p>
+    <form id="formPlaylist" class="contenido" autocomplete="off">
+      <input class="abs campo reveal" name="cancion" aria-label="Canción" maxlength="120" style="--x:177;--y:895;--w:833;--h:71" required>
+      <button class="abs btn reveal" type="submit" style="--x:441;--y:1023;--w:299;--h:65">AGREGAR</button>
+    </form>
+
+    <img class="abs reveal pop" src="assets/marco-firmas.png" alt="" style="--x:54.8;--y:1258.6;--w:1078.3">
+    <img class="abs write" src="assets/libro-firmas.png" alt="Libro de firmas" style="--x:291.1;--y:1341.6;--w:618.9">
+    <p class="abs t-escribinos reveal" style="--y:1483">Escribinos. Lo vamos a guardar para siempre.</p>
+    <form id="formFirmas" autocomplete="off">
+      <input class="abs campo reveal" name="nombre" placeholder="Tu nombre" aria-label="Tu nombre" maxlength="60" style="--x:184;--y:1635;--w:361;--h:70" required>
+      <div class="abs reveal" style="--x:184;--y:1740;--w:833;--h:70">
+        <input class="campo full-h" name="mensaje" placeholder="Tu mensaje" aria-label="Tu mensaje" maxlength="500" required>
+        <button class="enviar-mini" type="submit" aria-label="Firmar"><svg viewBox="0 0 24 24"><path d="M5 12h12M12 6l6 6-6 6"/></svg></button>
+      </div>
+      <p class="abs gracias-firma" id="graciasFirma" style="--y:1640" hidden></p>
+    </form>
+
+    <div class="abs fondo-rosa" style="--x:0;--y:2108;--w:1188;--h:457"></div>
+    <img class="abs twinkle" src="assets/destello-3.png" alt="" style="--x:51;--y:2045.8;--w:22.7">
+    <img class="abs twinkle d2" src="assets/destello-4.png" alt="" style="--x:263.3;--y:2021.3;--w:18.9">
+    <img class="abs reveal float" src="assets/anillos-2.png" alt="" style="--x:41.3;--y:2063.4;--w:238">
+    <p class="abs t-regalos reveal" style="--y:2208">Tu compañía es lo que más nos importa. Si<br>querés regalar algo más, acá te dejamos cómo.</p>
+    <button class="abs btn reveal" id="btnDatos" style="--x:444;--y:2394;--w:299;--h:65">VER DATOS</button>
+  </section>
+
+  <!-- ============ PÁGINA 5 · Confirmación ============ -->
+  <section class="page p-final" id="confirmar" aria-label="Confirmar asistencia">
+    <img class="abs write" src="assets/acompanas.png" alt="¿Nos acompañás?" style="--x:272.6;--y:166.3;--w:650.6">
+    <p class="abs t-confirma reveal" style="--y:311">Confirmá asistencia lo antes posible</p>
+    <form id="formRsvp" autocomplete="on" novalidate>
+      <input class="abs campo reveal" name="nombre" placeholder="Nombre y apellido" aria-label="Nombre y apellido" autocomplete="name" maxlength="80" style="--x:179;--y:404;--w:833;--h:71" required>
+      <fieldset class="abs radios reveal" style="--x:198;--y:520;--w:600">
+        <legend class="sr">Asistencia</legend>
+        <label><input type="radio" name="asiste" value="si" required><span class="radio"></span>¡Confirmo!</label>
+        <label><input type="radio" name="asiste" value="no"><span class="radio"></span>No puedo asistir</label>
+      </fieldset>
+      <input class="abs campo reveal" name="restriccion" placeholder="Restricción alimentaria" aria-label="Restricción alimentaria" maxlength="120" style="--x:179;--y:651;--w:833;--h:71">
+      <button class="abs btn reveal" type="submit" style="--x:444;--y:790;--w:299;--h:65">ENVIAR</button>
+      <p class="abs gracias-rsvp" id="graciasRsvp" style="--y:420" hidden></p>
+    </form>
+    <img class="abs reveal float d2" id="sobre" src="assets/sobre.png" alt="" style="--x:926;--y:745.3;--w:194.2">
+  </section>
+</main>
+
+<!-- ventana emergente reutilizable -->
+<dialog id="modal" class="modal">
+  <button class="modal-x" aria-label="Cerrar" data-cerrar>×</button>
+  <div id="modalCuerpo"></div>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<div id="visor" class="visor" hidden>
+  <img id="visorImg" alt="">
+  <button class="modal-x" aria-label="Cerrar" data-cerrar-visor>×</button>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
