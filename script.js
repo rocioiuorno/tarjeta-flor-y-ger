@@ -105,9 +105,12 @@
   addEventListener("load", () => { inicio(); pos = car.scrollLeft; });
   addEventListener("resize", () => { inicio(); pos = car.scrollLeft; });
   const reduce = estatica || matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const VELOCIDAD = 20; // unidades de diseño por segundo (más bajo = más lento)
+  let antes = performance.now();
   (function anim() {
+    const ahora = performance.now(), dt = Math.min(0.1, (ahora - antes) / 1000); antes = ahora;
     if (!arrastre && Date.now() > pausa && !reduce) {
-      pos += 0.35 * u() * 2;
+      pos += VELOCIDAD * u() * dt;
       car.scrollLeft = pos;
     } else pos = car.scrollLeft;
     const v = vuelta();
@@ -115,6 +118,8 @@
       if (car.scrollLeft >= 2 * v) { pos -= v; car.scrollLeft = pos; }
       if (car.scrollLeft < v * 0.5) { pos += v; car.scrollLeft = pos; }
     }
+    // algunos celulares redondean el scroll a píxeles enteros: la fracción se completa acá
+    pista.style.transform = `translateX(${car.scrollLeft - pos}px)`;
     requestAnimationFrame(anim);
   })();
   car.addEventListener("touchstart", () => pausa = Date.now() + 4000, { passive: true });
