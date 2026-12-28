@@ -11,9 +11,7 @@ window.CONFIG = {
 
   // Fotos del carrusel "momentos" (en orden).
   fotos: [
-    "assets/momentos/momento-1.jpg",
     "assets/momentos/momento-2.jpg",
-    "assets/momentos/momento-3.jpg",
     "assets/momentos/momento-4.jpg",
     "assets/momentos/momento-5.jpg",
     "assets/momentos/momento-6.jpg"
