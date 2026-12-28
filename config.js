@@ -1,7 +1,7 @@
 // ===== DATOS EDITABLES DE LA TARJETA =====
 window.CONFIG = {
-  // Fecha y hora de la ceremonia (hora de Argentina, -03:00). CONFIRMAR EL MES.
-  fecha: "2027-06-19T21:00:00-03:00",
+  // Fecha y hora de la ceremonia (hora de Argentina, -03:00).
+  fecha: "2027-02-19T21:00:00-03:00",
   duracionHoras: 6,
 
   titulo: "Casamiento de Flor y Ger",
